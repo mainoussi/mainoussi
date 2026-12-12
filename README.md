@@ -1,6 +1,7 @@
 # Hi, I'm Mohammed Ainoussi
 
 **Senior BI & Data Architect · Microsoft Fabric · Data & AI**
+
 Based in Lausanne, Switzerland
 
 I design and build end-to-end data platforms, from ingestion pipelines to semantic models and dashboards. For 12 years, I have helped business teams make decisions with data they can trust. I am now extending my work to AI: making data AI-ready and building LLM-based solutions on top of it.
